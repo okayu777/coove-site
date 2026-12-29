@@ -4,75 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Coove プライバシーポリシー</title>
-<style>
-  :root { color-scheme: dark; }
-  body { margin: 0; background: #0f0f0f; color: #f0f0f0; font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif; line-height: 1.8; }
-  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 80px; }
-  h1 { font-size: 24px; margin: 0 0 8px; }
-  h2 { font-size: 17px; margin: 36px 0 8px; }
-  p, li { font-size: 15px; color: #d6d6d6; }
-  .muted { color: #888; font-size: 13px; }
-  table { border-collapse: collapse; width: 100%; font-size: 14px; }
-  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #2a2a2a; }
-  th { color: #888; font-weight: 500; white-space: nowrap; }
-  a { color: #f5b14c; }
-</style>
+<link rel="canonical" href="https://coove.app/privacy">
+<meta http-equiv="refresh" content="0; url=https://coove.app/privacy">
 </head>
 <body>
-<main>
-  <h1>Coove プライバシーポリシー</h1>
-  <p class="muted">最終更新: 2026 年 12 月 30 日</p>
-
-  <p>Coove（クーヴ）は、招待した友達だけの小さな room で、聴いている曲と「ここ好き」（曲の好きな瞬間）を共有するアプリです。このページでは、アプリが何を集め、どう使い、誰に見えるかを説明します。</p>
-
-  <h2>集める情報</h2>
-  <table>
-    <tr><th>アカウント</th><td>Apple でサインインしたときの名前とメールアドレス。名前は表示名として使い、あとから変えられます。メールアドレスは Apple の「メールを非公開」を使ったものでも構いません。</td></tr>
-    <tr><th>プロフィール</th><td>表示名と、自分で選んだプロフィール写真。</td></tr>
-    <tr><th>音楽サービスとの連携</th><td>Apple Music（または Spotify）を連携すると、あなたに代わって再生中の曲や最近再生した曲を取得するための認証トークンをサーバーに保存します。トークンは本人以外が読めないように保護され、第三者に渡しません。</td></tr>
-    <tr><th>聴いている曲</th><td>アプリを開いている間の再生中の曲と、最近再生した曲。同じ room の友達に「今聴いてる」「◯分前に聴いてた」として表示されます。聴いた履歴は 90 日で自動的に消えます。</td></tr>
-    <tr><th>あなたが残したもの</th><td>ここ好き（曲の秒数とひとこと）、反応（それな・♥）、お題に入れた曲、room の名前とひとこと。</td></tr>
-    <tr><th>通知用のトークン</th><td>通知をオンにした場合、端末に通知を届けるためのトークン。</td></tr>
-  </table>
-  <p>広告や行動分析のための SDK は入れていません。位置情報や連絡先にはアクセスしません。</p>
-
-  <h2>誰に見えるか</h2>
-  <ul>
-    <li>あなたの表示名・写真・聴いている曲・ここ好き・お題の曲は、<strong>同じ room に入っている友達だけ</strong>に見えます。公開のタイムラインはありません。</li>
-    <li>新しい room に入ると、その room の友達にも、あなたの過去のここ好きと聴いた履歴が見えるようになります。入るときにアプリが知らせます。</li>
-    <li>聴いた履歴の共有は、Me の「聴いた履歴を見せる」で止められます。ここ好きは 1 タップで消せます。</li>
-  </ul>
-
-  <h2>使い方（目的）</h2>
-  <ul>
-    <li>友達との共有機能（今聴いてる曲、ここ好き、お題）を動かすため</li>
-    <li>お題の公開や反応を通知するため（通知は種類ごとにオフにできます）</li>
-    <li>お題のプレイリストを Apple Music / Spotify に書き出すため</li>
-  </ul>
-  <p>これ以外の目的（広告、第三者への販売、アルゴリズムによるおすすめ）には使いません。</p>
-
-  <h2>保存場所と第三者</h2>
-  <ul>
-    <li>データは Amazon Web Services（AWS）の東京リージョンに保存します。2026 年 12 月 30 日に Supabase から移しました。移す前の控えは、確認のためしばらく Supabase に残ります。</li>
-    <li>ログインと音楽の再生・取得に Apple（Sign in with Apple、MusicKit、Apple Music API）、Spotify を連携した場合は Spotify を使います。</li>
-    <li>通知の配送に Expo の通知サービスと Apple のプッシュ通知（APNs）を使います。</li>
-  </ul>
-
-  <h2>保存期間と削除</h2>
-  <ul>
-    <li>聴いた履歴は 90 日で自動的に消えます。</li>
-    <li>ここ好き・反応・お題の曲は、あなたが消すまで残ります。room を出ると、その room の友達からは見えなくなります。</li>
-    <li>アカウントとすべてのデータは、アプリの Me →「アカウントを消す」からいつでも消せます（ここ好き・お題の曲・履歴・写真・room への参加がその場で消えます）。メールでの依頼も受け付けます。</li>
-  </ul>
-
-  <h2>年齢</h2>
-  <p>Coove は 13 歳未満の方の利用を想定していません。</p>
-
-  <h2>変更</h2>
-  <p>このポリシーを変えるときは、このページを更新し、大きな変更はアプリ内でも知らせます。</p>
-
-  <h2>連絡先</h2>
-  <p>coove@miraivision.co.jp</p>
-</main>
+<p>このページは <a href="https://coove.app/privacy">https://coove.app/privacy</a> に移りました。</p>
 </body>
 </html>
